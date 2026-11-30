@@ -133,15 +133,22 @@ explicitly:
    contributes to project repositories must be registered (in
    MAINTAINERS.md or a linked registry) with a named Maintainer who
    operates it and is accountable for its output.
-3. **Every merge has an accountable human.** No agent-authored change is
-   merged without review and explicit approval by a human Maintainer or
-   Reviewer, and the merging human is accountable for the change exactly
-   as if they had written it. Auto-merge automation may only act on
-   approvals already given by humans.
-4. **Attribution and DCO.** Agent-authored commits are labeled as such
-   (see [CONTRIBUTING.md](CONTRIBUTING.md)); the DCO sign-off is made by
-   the responsible human, who thereby certifies the contribution under
-   the DCO on the agent's behalf.
+3. **Every merge has an accountable human.** Agent-authored changes
+   merge according to the repository's ACMM level, as set out in
+   [AI_POLICY.md](AI_POLICY.md). Below L6, a human Maintainer or Reviewer
+   reviews the change and releases its `hold` before it merges, and is
+   accountable for it as if they had written it. At L6, automation may
+   merge an eligible agent change once the same required checks pass, in
+   repositories where a Maintainer has turned auto-merge on; that
+   Maintainer is accountable for what it merges. Auto-merge never bypasses
+   a failing required check or a DCO failure, and a `hold` applied by a
+   human always wins.
+4. **Attribution and DCO.** Agent-authored changes are labeled as such
+   (see [AI_POLICY.md](AI_POLICY.md)). An agent signs off only the
+   commits it authored, under the GitHub App identity, and never signs
+   for a person. Each agent's sign-off is answered for by its registered
+   responsible Maintainer (rule 2). No person signs off on an agent's
+   behalf.
 5. **Review-power limits.** Agent reviews (including any future automated
    "reviewer lane") are advisory. They never satisfy a required-approval
    rule by themselves.
