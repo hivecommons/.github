@@ -12,8 +12,8 @@ and project rules (including the AI-agent policy) are in
   under Apache-2.0 via pull request — including maintainers'
   own changes. Nobody pushes directly to protected branches.
 - Using AI tools is welcome. Follow the
-  [AI Contribution Policy](AI_POLICY.md) for disclosure (`Assisted-by:`
-  trailer and a PR note), sign-off and review rules.
+  [AI Contribution Policy](AI_POLICY.md) for disclosure (a note in the PR
+  description), sign-off and review rules.
 
 ## DCO: Sign Your Commits (required)
 

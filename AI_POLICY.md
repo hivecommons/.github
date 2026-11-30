@@ -36,31 +36,25 @@ Disclose AI help whenever a tool wrote or substantially changed part of your
 contribution. You do not need to disclose spell-checking, search, or
 completions of a few words.
 
-- **Commit trailer.** Add one `Assisted-by:` line per tool to each commit
-  that the tool helped write:
+Disclosure goes in the **PR description**, not in commit trailers.
+
+- **People.** Add a sentence to the PR description saying which tool you
+  used, what you used it for, and how you checked the result. For example:
+  "Tests drafted with an AI coding assistant; I reviewed each one and ran
+  the suite locally."
+- **Hive agents disclose by default.** Agent PRs are opened by the hive
+  GitHub App, so the author is visibly a bot. The PR description ends with
+  a footer naming the agent, backend and model, in this form:
 
   ```text
-  Assisted-by: AGENT:MODEL [TOOL ...]
-  Assisted-by: claude-code:claude-opus-5-5
+  -- hive: agent=scanner backend=claude model=MODEL
   ```
 
-  The LF report recommends this format, which the Linux kernel introduced.
-  The kernel has since moved disclosure to the patch cover letter
-  ([commit 1e035297ffda](https://git.kernel.org/torvalds/c/1e035297ffda)).
-  We keep the trailer because it is machine-readable, and also ask for the
-  PR note below.
-- **PR description.** Add a sentence saying which tool you used, what you used
-  it for, and how you checked the result.
+  PRs sent through the contributor relay carry the same footer.
 - **`Co-authored-by` is for people.** Use it to credit a human who
-  contributed, for example the author of the issue that a PR fixes. Name
-  tools and models in `Assisted-by` instead. Some tools add a model
-  `Co-authored-by` line by default. We tolerate that line, but it does not
-  replace `Assisted-by`.
-- **Hive agents disclose by default.** Agent PRs are opened by the hive
-  GitHub App, so the author is visibly a bot, and agent commits name the
-  agent role (for example `scanner`) in their sign-off. Where an operator
-  has turned on the hive's `Assisted-by` commit setting (off by default),
-  agent commits also carry `Assisted-by: AGENT:MODEL`.
+  contributed, for example the author of the issue that a PR fixes. Some
+  tools add a model `Co-authored-by` line by default. We tolerate that line,
+  but it does not replace the PR description note.
 
 ## 4. Human responsibility
 
