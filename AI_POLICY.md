@@ -53,8 +53,8 @@ Disclosure goes in the **PR description**, not in commit trailers.
   PRs sent through the contributor relay carry the same footer.
 - **`Co-authored-by` is for people.** Use it to credit a human who
   contributed, for example the author of the issue that a PR fixes. Some
-  tools add a model `Co-authored-by` line by default. We tolerate that line,
-  but it does not replace the PR description note.
+  tools add a model `Co-authored-by` line by default. Remove it before you
+  open a PR. AI use is disclosed in the PR description.
 
 ## 4. Human responsibility
 
