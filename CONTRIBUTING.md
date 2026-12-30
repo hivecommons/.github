@@ -30,6 +30,12 @@ certifies you have the right to submit the work under the project license
 `git commit --amend -s` (or rebase with `--signoff`) and force-push your
 branch. Maintainers will not bypass a failing DCO check.
 
+If you start from a commit a bot made (a hive candidate branch, a closed
+hive PR), make it yours before you push: on that commit run
+`git commit --amend --reset-author -s` and change the bot's
+`Signed-off-by:` line to `Co-authored-by:`. Do this only to a bot's
+commits; a person's commit keeps its author and sign-off.
+
 ## Branches and Targets
 
 - **v4** is the default branch (stable line). Bug fixes target v4 unless
